@@ -808,6 +808,10 @@ a:focus-visible, button:focus-visible {
 /* IoT — Electric Blue */
 .theme-iot { --primary: #2563eb; --primary-light: #60a5fa; --primary-glow: rgba(96, 165, 250, 0.3); }
 
+/* EdgeVoice — Rose/Pink */
+.theme-edgevoice { --primary: #e11d48; --primary-light: #fda4af; --primary-glow: rgba(244, 63, 94, 0.35); }
+
+
 /* ---- Responsive refinements ---- */
 @media (max-width: 480px) {
   .container { padding: 0 16px; }
