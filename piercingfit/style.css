@@ -24,6 +24,13 @@ p{color:var(--soft);margin:14px 0 0}
 .hero p:not(.eyebrow){max-width:43ch;margin:22px 0 30px}
 .cta{display:inline-block;background:var(--ink);color:white;padding:14px 26px;border-radius:40px;font-size:16px;font-weight:600;text-decoration:none}
 .cta:hover{color:white;background:#6b2d50}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;font-size:16px}
+#beta{scroll-margin-top:20px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:24px 0;margin:24px 0;border-block:1px solid #ddc4bf}
+.steps li{margin-left:1.4em}
+.steps li::marker{color:#94405e;font-weight:700}
+.steps li a{margin:0;display:inline}
+.steps p{font-size:16px;margin-top:6px}
 figure{--dark:#9c571e;--mid:#efba58;--light:#fff5c9;margin:0;border-radius:36px;background:radial-gradient(ellipse at 40% 32%,#874661,#471932 60%,#290b22);color:#fff1d5;overflow:hidden;padding:8% 0 6%;text-align:center}
 figure svg{display:block;width:100%}
 figure .eyebrow{color:#ffdea5;margin:0}
@@ -49,6 +56,7 @@ footer{border-top:1px solid var(--rule);padding-bottom:42px;color:var(--soft)}
  header,footer{flex-direction:column;gap:16px;padding:18px 0}
  nav{gap:16px;justify-content:center;font-size:13px}
  .hero,.columns{grid-template-columns:1fr;gap:32px}
+ .steps{grid-template-columns:1fr;gap:18px}
  .hero,.details,.legal{padding:35px 0}
  figure{max-width:520px;width:100%;justify-self:center}
  .hero p:not(.eyebrow){margin:16px 0 22px}
