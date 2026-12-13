@@ -6,12 +6,21 @@
   <title>PiercingFit: Piercing Try On | Cyberfly Labs</title>
   <meta name="description" content="Try nose and lip piercings on your photos with PiercingFit for Android. Compare four metal finishes and fine-tune placement on your device.">
   <link rel="canonical" href="https://cyberfly-labs.github.io/piercingfit/">
-  <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="PiercingFit — Try on nose and lip piercings">
+  <meta property="og:description" content="Join the Android beta and try virtual jewelry on your own photos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cyberfly-labs.github.io/piercingfit/">
+  <meta property="og:image" content="https://cyberfly-labs.github.io/piercingfit/feature.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="PiercingFit portrait with a gold nostril hoop">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.png?v=portrait">
+  <link rel="stylesheet" href="style.css?v=portrait">
 </head>
 <body>
 <header>
-  <a class="logo" href="./"><img src="icon.png" width="42" height="42" alt="">PiercingFit</a>
+  <a class="logo" href="./"><img src="icon.png?v=portrait" width="42" height="42" alt="">PiercingFit</a>
   <nav aria-label="Main">
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms</a>
@@ -30,6 +39,28 @@
       <a href="#collection">Explore the collection</a>
     </div>
   </div>
+  <img class="feature" src="feature.png" width="1024" height="500" fetchpriority="high"
+       alt="PiercingFit — try on nose and lip piercings. A woman wears a gold nostril hoop.">
+</section>
+<section class="panel" id="beta" aria-labelledby="beta-title">
+  <h2 id="beta-title">Join the PiercingFit beta</h2>
+  <p>Try PiercingFit on Android before the public release. Use the <strong>same Google account</strong> for all three steps. No purchase is required.</p>
+  <ol class="steps">
+    <li><a href="https://groups.google.com/g/cyberfly-app-testers">Join our Google Group</a>
+      <p>Select “Join group” in Cyberfly App Testers.</p></li>
+    <li><a href="https://play.google.com/apps/testing/io.cyberfly.piercingfit">Become a tester</a>
+      <p>Accept the testing invitation on Google Play.</p></li>
+    <li><a href="https://play.google.com/store/apps/details?id=io.cyberfly.piercingfit">Install PiercingFit</a>
+      <p>Open the Play Store on your Android phone and tap “Install”.</p></li>
+  </ol>
+  <p>Please stay enrolled for at least <strong>14 consecutive days</strong>. Try different styles and tell us how well the jewelry fits in your photos.</p>
+</section>
+<section class="details columns" id="collection" aria-label="PiercingFit features">
+  <div><p class="eyebrow">01 / Nose</p><h3>Stud or hoop?</h3><p>Try a stud or hoop on either nostril. Switch to a septum ring or a horseshoe to see a different silhouette.</p></div>
+  <div><p class="eyebrow">02 / Lips</p><h3>Five placements</h3><p>Compare Labret, Medusa, Monroe, Madonna and side labret. Use the mirrored selfie setting to preview the correct side.</p></div>
+  <div><p class="eyebrow">03 / Fine tune</p><h3>Make it yours</h3><p>Drag, pinch or twist the jewelry to adjust the fit. Compare with your original, then save a separate copy or share it.</p></div>
+</section>
+<section class="showcase">
   <figure>
   <p class="eyebrow">Explore the finishes</p>
   <svg viewBox="0 0 480 330" role="img" aria-label="Illustration of two polished piercing hoops with a ball closure">
@@ -91,29 +122,11 @@
     if (radio.checked) radio.onchange();
   });
 </script>
-</section>
-<section class="panel" id="beta" aria-labelledby="beta-title">
-  <h2 id="beta-title">Join the PiercingFit beta</h2>
-  <p>Try PiercingFit on Android before the public release. Use the <strong>same Google account</strong> for all three steps. No purchase is required.</p>
-  <ol class="steps">
-    <li><a href="https://groups.google.com/g/cyberfly-app-testers">Join our Google Group</a>
-      <p>Select “Join group” in Cyberfly App Testers.</p></li>
-    <li><a href="https://play.google.com/apps/testing/io.cyberfly.piercingfit">Become a tester</a>
-      <p>Accept the testing invitation on Google Play.</p></li>
-    <li><a href="https://play.google.com/store/apps/details?id=io.cyberfly.piercingfit">Install PiercingFit</a>
-      <p>Open the Play Store on your Android phone and tap “Install”.</p></li>
-  </ol>
-  <p>Please stay enrolled for at least <strong>14 consecutive days</strong>. Try different styles and tell us how well the jewelry fits in your photos.</p>
-</section>
-<section class="details columns" id="collection" aria-label="PiercingFit features">
-  <div><p class="eyebrow">01 / Nose</p><h3>Stud or hoop?</h3><p>Try a stud or hoop on either nostril. Switch to a septum ring or a horseshoe to see a different silhouette.</p></div>
-  <div><p class="eyebrow">02 / Lips</p><h3>Five placements</h3><p>Compare Labret, Medusa, Monroe, Madonna and side labret. Use the mirrored selfie setting to preview the correct side.</p></div>
-  <div><p class="eyebrow">03 / Fine tune</p><h3>Make it yours</h3><p>Drag, pinch or twist the jewelry to adjust the fit. Compare with your original, then save a separate copy or share it.</p></div>
-</section>
-<section class="panel">
+  <div class="panel">
   <h2>Your photo stays with you.</h2>
   <p>Face detection and editing run on your device. No account is required. Choose which photos to keep in Recent edits, and remove them whenever you want.</p>
   <a href="privacy.html">How PiercingFit uses data →</a>
+  </div>
 </section>
 <section class="details columns">
   <div><h3>Beta feedback</h3><p>Spotted a placement issue or having trouble joining? <a href="mailto:cyberflyapps@gmail.com?subject=PiercingFit%20beta">Email Cyberfly Labs</a> with your phone model and what happened.</p></div>
