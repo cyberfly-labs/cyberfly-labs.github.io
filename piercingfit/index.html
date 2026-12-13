@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PiercingFit: Piercing Try On | Cyberfly Labs</title>
+  <meta name="description" content="Try nose and lip piercings on your photos with PiercingFit for Android. Compare four metal finishes and fine-tune placement on your device.">
+  <link rel="canonical" href="https://cyberfly-labs.github.io/piercingfit/">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="./"><img src="icon.png" width="42" height="42" alt="">PiercingFit</a>
+  <nav aria-label="Main">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
+    <a href="mailto:cyberflyapps@gmail.com">Support</a>
+  </nav>
+</header>
+<main>
+
+<section class="hero">
+  <div>
+    <p class="eyebrow">Virtual try-on · Android 10+</p>
+    <h1>See it on you<br><em>before you decide.</em></h1>
+    <p>Would a gold hoop or a tiny silver stud suit you better? Try nose and lip jewelry on your own photo with PiercingFit.</p>
+    <a class="cta" href="#collection">Explore the collection ↓</a>
+  </div>
+  <figure>
+  <p class="eyebrow">Explore the finishes</p>
+  <svg viewBox="0 0 480 330" role="img" aria-label="Illustration of two polished piercing hoops with a ball closure">
+    <defs>
+      <linearGradient id="metal" x1="0" x2=".8" y1="0" y2=".96">
+        <stop stop-color="var(--mid)"/><stop offset=".13" stop-color="var(--light)"/><stop offset=".28" stop-color="var(--mid)"/><stop offset=".41" stop-color="var(--dark)"/><stop offset=".6" stop-color="var(--mid)"/><stop offset=".76" stop-color="var(--light)"/><stop offset="1" stop-color="var(--dark)"/>
+      </linearGradient>
+      <radialGradient id="ball" cx=".3" cy=".2" r=".86">
+        <stop stop-color="white"/><stop offset=".18" stop-color="var(--light)"/><stop offset=".54" stop-color="var(--mid)"/><stop offset=".85" stop-color="var(--dark)"/><stop offset="1" stop-color="var(--mid)"/>
+      </radialGradient>
+      <path id="star" d="M0-26Q2-2 21 0Q2 2 0 26Q-2 2-21 0Q-2-2 0-26" fill="#fff6e5"/>
+      <g id="hoop" fill="none">
+        <circle r="104" stroke="var(--dark)" stroke-width="25"/>
+        <circle r="104" stroke="url(#metal)" stroke-width="22"/>
+        <path d="M-94-55A109 109 0 0 1 28-105M100 9A100 100 0 0 1 40 92" stroke="white" stroke-linecap="round" stroke-width="3.4" opacity=".72"/>
+        <circle r="97" stroke="var(--light)" opacity=".5" stroke-width="2"/>
+      </g>
+    </defs>
+    <g opacity=".12" fill="none" stroke="#ffdbac"><circle cx="240" cy="-60" r="330"/><circle cx="240" cy="-60" r="350"/><circle cx="240" cy="-60" r="370"/></g>
+    <g style="filter:drop-shadow(2px 12px 8px #1f071d99)">
+      <use href="#hoop" transform="translate(191 177) rotate(-32) scale(1.08 .96)"/>
+      <use href="#hoop" transform="translate(309 154) rotate(24) scale(.75 .65)"/>
+      <circle cx="233" cy="154" r="21" fill="url(#ball)"/>
+      <ellipse cx="226" cy="145" rx="4.6" ry="3.4" fill="white"/>
+    </g>
+    <use href="#star" transform="translate(100 128)"/>
+    <use href="#star" transform="translate(377 191) scale(.72)"/>
+    <use href="#star" transform="translate(350 80) scale(.44)"/>
+  </svg>
+  <fieldset class="choices" aria-label="Preview a metal finish"></fieldset>
+  <figcaption aria-live="polite">Gold · Jewelry illustration</figcaption>
+</figure>
+<script>
+  const finishes = [
+    ['Gold','#9c571e','#efba58','#fff5c9'],
+    ['Silver','#444957','#b7c1d3','#ffffff'],
+    ['Black','#090913','#474652','#bcbcc7'],
+    ['Rose gold','#8c402f','#e7987e','#fff1dd']
+  ];
+  const figure = document.querySelector('figure');
+  finishes.forEach(([name,dark,mid,light],i) => {
+    const label = document.createElement('label');
+    const radio = document.createElement('input');
+    radio.type = 'radio';
+    radio.name = 'finish';
+    radio.checked = i === 0;
+    radio.setAttribute('aria-label',name);
+    label.title = name;
+    radio.style.setProperty('--a',dark);
+    radio.style.setProperty('--b',light);
+    radio.onchange = () => {
+      figure.style.setProperty('--dark',dark);
+      figure.style.setProperty('--mid',mid);
+      figure.style.setProperty('--light',light);
+      figure.querySelector('figcaption').textContent = name + ' · Jewelry illustration';
+    };
+    label.append(radio);
+    figure.querySelector('fieldset').append(label);
+    if (radio.checked) radio.onchange();
+  });
+</script>
+</section>
+<section class="details columns" id="collection" aria-label="PiercingFit features">
+  <div><p class="eyebrow">01 / Nose</p><h3>Stud or hoop?</h3><p>Try a stud or hoop on either nostril. Switch to a septum ring or a horseshoe to see a different silhouette.</p></div>
+  <div><p class="eyebrow">02 / Lips</p><h3>Five placements</h3><p>Compare Labret, Medusa, Monroe, Madonna and side labret. Use the mirrored selfie setting to preview the correct side.</p></div>
+  <div><p class="eyebrow">03 / Fine tune</p><h3>Make it yours</h3><p>Drag, pinch or twist the jewelry to adjust the fit. Compare with your original, then save a separate copy or share it.</p></div>
+</section>
+<section class="panel">
+  <h2>Your photo stays with you.</h2>
+  <p>Face detection and editing run on your device. No account is required. Choose which photos to keep in Recent edits, and remove them whenever you want.</p>
+  <a href="privacy.html">How PiercingFit uses data →</a>
+</section>
+<section class="details columns">
+  <div><h3>Android availability</h3><p>PiercingFit is preparing for release on Google Play. For availability and support, <a href="mailto:cyberflyapps@gmail.com">contact Cyberfly Labs</a>.</p></div>
+  <div><h3>Free exports</h3><p>Save a watermarked JPEG up to 1280 pixels. When available, finish an optional rewarded ad for one save without the watermark.</p></div>
+  <div><h3>A visual preview</h3><p>Placement and color are estimates. Ask a qualified piercer about fit, jewelry size and whether a placement suits your anatomy.</p></div>
+</section>
+</main>
+<footer>
+  <a href="../">© 2026 Cyberfly Labs</a>
+  <nav aria-label="Footer">
+    <a href="./">PiercingFit</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</footer>
+</body>
+</html>
