@@ -1,0 +1,20 @@
+FaceEdge
+Cyberfly Labs • Android portrait editor
+Package: io.cyberfly.faceedge
+
+Short description
+Edit portraits with looks, makeup, headwear and on-device retouching tools.
+
+Full description
+Explore a new look with FaceEdge. Open a photo, take a selfie or try the sample portrait. Browse effects on your own image, adjust the strength and hold the comparison button to see the difference before applying an edit.
+
+• Choose a portrait preset, or build your own look one edit at a time.
+• Adjust skin, eye color, lipstick, blush, hair color and facial hair.
+• Try glasses, nose rings, bindis, headscarves and caps. Fine-tune placement, size and rotation.
+• Experiment with stylized age effects or replace the background.
+• Crop, rotate, draw and add captions. Undo changes or save your result as a PNG.
+
+FaceEdge processes portraits on your device. Clear recent photos from the home screen whenever you like. Some tools require a clearly visible face. Results depend on lighting, face angle and the original photo. Some features require Premium.
+
+Release notes
+Introducing FaceEdge for Android: a portrait editor with live effect previews, searchable tools, adjustable accessories and PNG export.
